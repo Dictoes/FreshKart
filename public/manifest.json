@@ -1,0 +1,9 @@
+{
+  "name": "FreshKart — Farm-to-Table Marketplace",
+  "short_name": "FreshKart",
+  "description": "Direct-from-farmer marketplace with Same-Day Priority, By-Batch Saver delivery, and built-in AI Assistant.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f8fafc",
+  "theme_color": "#00b14f"
+}

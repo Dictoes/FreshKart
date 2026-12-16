@@ -1,0 +1,504 @@
+@import "tailwindcss";
+
+:root {
+  --font-dm-sans: "DM Sans";
+  --font-work-sans: "Work Sans";
+  --background: #f7f8fa;
+  --foreground: #0f172a;
+  --brand-green: #00b14f;
+  --brand-green-hover: #008f3f;
+  --brand-forest: #064e3b;
+  --brand-mint: #d9f2e4;
+  --brand-gold: #f59e0b;
+  --brand-orange: #f5923e;
+  --brand-red: #dc2626;
+  --brand-border: #e5e7eb;
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-work-sans), -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+}
+
+h1, h2, h3, h4 {
+  font-family: var(--font-dm-sans), var(--font-work-sans), sans-serif;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Clean Leaflet container defaults */
+.leaflet-container {
+  font-family: inherit;
+  z-index: 10;
+}
+
+/* Cebu Farmer Mascot Animations */
+@keyframes fk-bob {
+  0%, 100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-5px);
+  }
+}
+
+@keyframes fk-shadow {
+  0%, 100% {
+    transform: scaleX(1);
+    opacity: 0.28;
+  }
+  50% {
+    transform: scaleX(0.88);
+    opacity: 0.16;
+  }
+}
+
+@keyframes fk-wave {
+  0%, 100% {
+    transform: rotate(0deg);
+  }
+  20% {
+    transform: rotate(-18deg);
+  }
+  35% {
+    transform: rotate(8deg);
+  }
+  50% {
+    transform: rotate(-14deg);
+  }
+  65% {
+    transform: rotate(0deg);
+  }
+}
+
+@keyframes fk-blink {
+  0%, 44%, 48%, 100% {
+    transform: scaleY(1);
+  }
+  46% {
+    transform: scaleY(0.08);
+  }
+}
+
+@keyframes fk-leaf {
+  0%, 100% {
+    transform: rotate(-4deg);
+  }
+  50% {
+    transform: rotate(6deg);
+  }
+}
+
+@keyframes fk-float {
+  0%, 100% {
+    transform: translateY(0px) rotate(0deg);
+  }
+  50% {
+    transform: translateY(-6px) rotate(6deg);
+  }
+}
+
+@keyframes fk-cheer {
+  0%, 100% {
+    transform: translateY(0px) scale(1);
+  }
+  35% {
+    transform: translateY(-10px) scale(1.03);
+  }
+  65% {
+    transform: translateY(-2px) scale(0.99);
+  }
+}
+
+@keyframes fk-shake {
+  0%, 100% {
+    transform: translateX(0);
+  }
+  20%, 60% {
+    transform: translateX(-4px);
+  }
+  40%, 80% {
+    transform: translateX(4px);
+  }
+}
+
+@keyframes fk-ear-left {
+  0%, 72%, 100% {
+    transform: rotate(0deg);
+  }
+  78% {
+    transform: rotate(-10deg);
+  }
+  84% {
+    transform: rotate(4deg);
+  }
+  90% {
+    transform: rotate(-6deg);
+  }
+}
+
+@keyframes fk-ear-right {
+  0%, 66%, 100% {
+    transform: rotate(0deg);
+  }
+  72% {
+    transform: rotate(10deg);
+  }
+  78% {
+    transform: rotate(-4deg);
+  }
+  84% {
+    transform: rotate(6deg);
+  }
+}
+
+@keyframes fk-tail {
+  0%, 100% {
+    transform: rotate(-8deg);
+  }
+  50% {
+    transform: rotate(14deg);
+  }
+}
+
+@keyframes fk-peek-wave {
+  0%, 100% {
+    transform: translateX(0px) translateY(0px) rotate(-2deg);
+  }
+  25% {
+    transform: translateX(4px) translateY(-4px) rotate(3deg);
+  }
+  50% {
+    transform: translateX(1px) translateY(-1px) rotate(-1deg);
+  }
+  75% {
+    transform: translateX(5px) translateY(-5px) rotate(4deg);
+  }
+}
+
+@keyframes fk-mascot-wave {
+  0%, 100% {
+    transform: translateY(0px) rotate(-1.5deg);
+  }
+  50% {
+    transform: translateY(-6px) rotate(2.5deg);
+  }
+}
+
+/* Multi-Part Rigged Comic Kalabaw Animations */
+@keyframes fk-rig-body {
+  0%, 100% {
+    transform: translateY(0px) rotate(-1deg);
+  }
+  50% {
+    transform: translateY(-6px) rotate(1.5deg);
+  }
+}
+
+@keyframes fk-rig-hat {
+  0%, 100% {
+    transform: translateY(0px) rotate(0deg);
+  }
+  55% {
+    transform: translateY(-3px) rotate(2deg);
+  }
+}
+
+@keyframes fk-rig-wave-r {
+  0%, 100% {
+    transform: rotate(0deg);
+  }
+  18% {
+    transform: rotate(-20deg);
+  }
+  34% {
+    transform: rotate(10deg);
+  }
+  50% {
+    transform: rotate(-16deg);
+  }
+  66% {
+    transform: rotate(6deg);
+  }
+  82% {
+    transform: rotate(0deg);
+  }
+}
+
+@keyframes fk-rig-wave-l {
+  0%, 100% {
+    transform: rotate(0deg);
+  }
+  25% {
+    transform: rotate(14deg);
+  }
+  50% {
+    transform: rotate(-8deg);
+  }
+  75% {
+    transform: rotate(10deg);
+  }
+}
+
+@keyframes fk-rig-kick {
+  0%, 100% {
+    transform: rotate(0deg);
+  }
+  50% {
+    transform: rotate(-12deg);
+  }
+}
+
+@keyframes fk-rig-ear-l {
+  0%, 70%, 100% {
+    transform: rotate(0deg);
+  }
+  76% {
+    transform: rotate(-12deg);
+  }
+  84% {
+    transform: rotate(5deg);
+  }
+  91% {
+    transform: rotate(-7deg);
+  }
+}
+
+@keyframes fk-rig-ear-r {
+  0%, 64%, 100% {
+    transform: rotate(0deg);
+  }
+  70% {
+    transform: rotate(12deg);
+  }
+  78% {
+    transform: rotate(-5deg);
+  }
+  85% {
+    transform: rotate(7deg);
+  }
+}
+
+@keyframes fk-rig-tail {
+  0%, 100% {
+    transform: rotate(-10deg);
+  }
+  50% {
+    transform: rotate(16deg);
+  }
+}
+
+@keyframes fk-rig-blink {
+  0%, 42%, 46%, 88%, 92%, 100% {
+    transform: scaleY(1);
+  }
+  44%, 90% {
+    transform: scaleY(0.06);
+  }
+}
+
+@keyframes fk-comic-peek {
+  0%, 100% {
+    transform: translateX(0px) translateY(0px) rotate(-1.5deg) scale(1, 1);
+  }
+  25% {
+    transform: translateX(5px) translateY(-6px) rotate(2.5deg) scale(0.98, 1.03);
+  }
+  50% {
+    transform: translateX(2px) translateY(-1px) rotate(-0.5deg) scale(1.02, 0.98);
+  }
+  75% {
+    transform: translateX(6px) translateY(-5px) rotate(3deg) scale(0.99, 1.02);
+  }
+}
+
+@keyframes fk-comic-idle {
+  0%, 100% {
+    transform: translateY(0px) scale(1, 1) rotate(-1deg);
+  }
+  50% {
+    transform: translateY(-7px) scale(0.98, 1.03) rotate(1.5deg);
+  }
+}
+
+/* Chibi 3D-Anime Kalabaw "Wave & Smile" Choreography */
+@keyframes fk-anime-breathe {
+  0%, 100% {
+    transform: translateY(0px) scale(1, 1);
+  }
+  50% {
+    transform: translateY(-4px) scale(0.99, 1.018);
+  }
+}
+
+@keyframes fk-anime-wave-shift {
+  0%, 100% {
+    transform: translateY(0px) rotate(0deg) scale(1);
+  }
+  25% {
+    transform: translateY(-5px) rotate(-2.5deg) scale(1.02);
+  }
+  50% {
+    transform: translateY(-2px) rotate(2.5deg) scale(1.01);
+  }
+  75% {
+    transform: translateY(-5px) rotate(-2deg) scale(1.02);
+  }
+}
+
+.fk-anim-bob {
+  animation: fk-bob 3.2s ease-in-out infinite;
+}
+
+.fk-anim-shadow {
+  transform-box: fill-box;
+  transform-origin: center;
+  animation: fk-shadow 3.2s ease-in-out infinite;
+}
+
+.fk-anim-wave {
+  animation: fk-wave 2.6s ease-in-out infinite;
+}
+
+.fk-anim-blink {
+  animation: fk-blink 4.2s ease-in-out infinite;
+}
+
+.fk-anim-leaf {
+  transform-box: fill-box;
+  transform-origin: bottom center;
+  animation: fk-leaf 3s ease-in-out infinite;
+}
+
+.fk-anim-float {
+  animation: fk-float 3.8s ease-in-out infinite;
+}
+
+.fk-anim-float-delayed {
+  animation: fk-float 4.4s ease-in-out 1.1s infinite;
+}
+
+.fk-anim-cheer {
+  transform-box: fill-box;
+  transform-origin: center bottom;
+  animation: fk-cheer 0.75s ease-in-out infinite;
+}
+
+.fk-anim-shake {
+  animation: fk-shake 0.45s ease-in-out 1;
+}
+
+.fk-anim-ear-left {
+  animation: fk-ear-left 4.6s ease-in-out infinite;
+}
+
+.fk-anim-ear-right {
+  animation: fk-ear-right 4.6s ease-in-out 0.35s infinite;
+}
+
+.fk-anim-tail {
+  animation: fk-tail 1.9s ease-in-out infinite;
+}
+
+.fk-anim-peek-wave {
+  transform-origin: bottom left;
+  animation: fk-peek-wave 3.4s ease-in-out infinite;
+}
+
+.fk-anim-mascot-wave {
+  transform-origin: bottom center;
+  animation: fk-mascot-wave 3.2s ease-in-out infinite;
+}
+
+.fk-rig-body {
+  transform-box: fill-box;
+  transform-origin: center bottom;
+  animation: fk-rig-body 2.8s ease-in-out infinite;
+}
+
+.fk-rig-hat {
+  animation: fk-rig-hat 2.8s ease-in-out 0.14s infinite;
+}
+
+.fk-rig-wave-r {
+  animation: fk-rig-wave-r 2.2s ease-in-out infinite;
+}
+
+.fk-rig-wave-l {
+  animation: fk-rig-wave-l 2.6s ease-in-out infinite;
+}
+
+.fk-rig-kick {
+  animation: fk-rig-kick 2.2s ease-in-out infinite;
+}
+
+.fk-rig-ear-l {
+  animation: fk-rig-ear-l 3.8s ease-in-out infinite;
+}
+
+.fk-rig-ear-r {
+  animation: fk-rig-ear-r 3.8s ease-in-out 0.3s infinite;
+}
+
+.fk-rig-tail {
+  animation: fk-rig-tail 1.6s ease-in-out infinite;
+}
+
+.fk-rig-blink {
+  animation: fk-rig-blink 4.8s ease-in-out infinite;
+}
+
+.fk-anim-comic-peek {
+  transform-origin: bottom left;
+  animation: fk-comic-peek 3.2s ease-in-out infinite;
+}
+
+.fk-anim-comic-idle {
+  transform-origin: bottom center;
+  animation: fk-comic-idle 2.9s ease-in-out infinite;
+}
+
+.fk-anim-anime-breathe {
+  transform-origin: bottom center;
+  animation: fk-anime-breathe 3s ease-in-out infinite;
+}
+
+.fk-anim-anime-wave {
+  transform-origin: bottom center;
+  animation: fk-anime-wave-shift 1.4s ease-in-out infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .fk-anim-bob,
+  .fk-anim-shadow,
+  .fk-anim-wave,
+  .fk-anim-blink,
+  .fk-anim-leaf,
+  .fk-anim-float,
+  .fk-anim-float-delayed,
+  .fk-anim-cheer,
+  .fk-anim-shake,
+  .fk-anim-ear-left,
+  .fk-anim-ear-right,
+  .fk-anim-tail,
+  .fk-anim-peek-wave,
+  .fk-anim-mascot-wave,
+  .fk-rig-body,
+  .fk-rig-hat,
+  .fk-rig-wave-r,
+  .fk-rig-wave-l,
+  .fk-rig-kick,
+  .fk-rig-ear-l,
+  .fk-rig-ear-r,
+  .fk-rig-tail,
+  .fk-rig-blink,
+  .fk-anim-comic-peek,
+  .fk-anim-comic-idle,
+  .fk-anim-anime-breathe,
+  .fk-anim-anime-wave {
+    animation: none !important;
+  }
+}
