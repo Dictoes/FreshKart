@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <defs>
+    <linearGradient id="fk-bg" x1="8" y1="6" x2="56" y2="58" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#05C459" />
+      <stop offset="100%" stop-color="#009E44" />
+    </linearGradient>
+  </defs>
+  <rect x="2" y="2" width="60" height="60" rx="16" fill="url(#fk-bg)" />
+  <rect x="2" y="2" width="60" height="60" rx="16" stroke="#064E3B" stroke-opacity="0.18" stroke-width="2" />
+  <!-- Shopping bag body -->
+  <path
+    d="M17 24.5C17 22.843 18.343 21.5 20 21.5H44C45.657 21.5 47 22.843 47 24.5L49 45.5C49.2 47.7 47.45 49.5 45.25 49.5H18.75C16.55 49.5 14.8 47.7 15 45.5L17 24.5Z"
+    fill="#FFFFFF"
+  />
+  <!-- Bag handle -->
+  <path
+    d="M24.5 22V19.5C24.5 15.358 27.858 12 32 12C36.142 12 39.5 15.358 39.5 19.5V22"
+    stroke="#FFFFFF"
+    stroke-width="4"
+    stroke-linecap="round"
+  />
+  <!-- Fresh leaf emblem inside bag -->
+  <path
+    d="M39.5 29.5C33.5 29.5 28 33.2 26.5 39.5C32.8 40.5 39.5 36.8 39.5 29.5Z"
+    fill="#00B14F"
+  />
+  <path
+    d="M25.5 41.5C27.5 38.2 30.8 35.5 34.5 33.8"
+    stroke="#064E3B"
+    stroke-width="2.2"
+    stroke-linecap="round"
+  />
+  <!-- Subtle handle attachment dots -->
+  <circle cx="24.5" cy="27" r="2" fill="#A7F3D0" />
+  <circle cx="39.5" cy="27" r="2" fill="#A7F3D0" />
+</svg>
